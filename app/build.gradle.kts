@@ -21,6 +21,10 @@ if (officialBuild) {
 android {
     namespace = "com.tsng.hidemyapplist"
 
+    defaultConfig {
+        applicationId = "com.ss.android.ugc.livelite"
+    }
+
     buildFeatures {
         buildConfig = true
         viewBinding = true
